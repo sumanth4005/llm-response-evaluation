@@ -1,0 +1,4 @@
+model,avg_accuracy,avg_relevance,avg_completeness,avg_tone,avg_overall,overall_ci95,avg_words,medium_or_high_risk,provenance
+ChatGPT,5.0,5.0,4.58,5.0,4.895,4.86-4.92,39.8,0,"live, human-scored"
+Claude,4.98,5.0,4.2,5.0,4.795,4.77-4.83,50.4,1,"live, human-scored, self-assessed"
+Gemini,4.86,5.0,4.32,5.0,4.795,4.75-4.83,39.1,0,sample (not live output)
